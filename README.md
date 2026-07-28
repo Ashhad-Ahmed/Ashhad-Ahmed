@@ -1,4 +1,4 @@
-#**Full-Stack Engineer | Exploring AI**
+**Full-Stack Engineer | Exploring AI**
         build software that streamlines business operations through automation and intelligent solutions.
 ## About Me
 
