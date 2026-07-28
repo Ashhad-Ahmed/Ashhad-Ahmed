@@ -1,10 +1,12 @@
 #**Full-Stack Engineer | Exploring AI**
         build software that streamlines business operations through automation and intelligent solutions.
-#**About Me**
+## About Me
+
+```python
 class AshhadAhmedSiddiqi:
     def __init__(self):
         self.name = "Ashhad Ahmed Siddiqi"
-        self.role = "Full Stack Engineer"
+        self.role = "Full-Stack Software Engineer"
         self.education = "Computer Science Undergraduate at UBIT, University of Karachi"
         self.focus = "Building software that automates business workflows and solves real-world problems."
         self.location = "Karachi, Pakistan"
@@ -14,19 +16,19 @@ class AshhadAhmedSiddiqi:
             "Business process automation"
         ]
         self.stack = [
-            "React", "React-Native", "Next.js", "Node.js", "Express.js",
-            "TypeScript", "Python", "MongoDB", "SQL",
-            "Firebase", "Supabase", "Docker"
+            "React", "React Native", "Next.js", "Node.js",
+            "Express.js", "TypeScript", "Python",
+            "MongoDB", "SQL", "Firebase", "Supabase", "Docker"
         ]
         self.commitment = "Helping clients by delivering projects on time."
         self.open_to = "Freelance & collaborations."
-        
 
     def build(self):
-        print("I transform ideas and manual processes into practical software solutions")
+        print("I transform ideas and manual processes into practical software solutions.")
 
 me = AshhadAhmedSiddiqi()
 me.build()
+```
 
 
 ## What I Do
